@@ -187,7 +187,7 @@ curl -H "x-api-key: YOUR_KEY" \
     "asset_types": [
       "stock"
     ],
-    "latest_date": "2026-11-02"
+    "latest_date": "2026-11-27"
   },
   {
     "slug": "china_star50",
@@ -199,7 +199,7 @@ curl -H "x-api-key: YOUR_KEY" \
     "asset_types": [
       "stock"
     ],
-    "latest_date": "2026-11-02"
+    "latest_date": "2026-11-27"
   }
 ]
 ```
@@ -360,7 +360,7 @@ currency's data means the same thing.
 ## Markets covered
 
 2,344 assets across 42 markets — 39 international stock exchanges, US equities/ETFs,
-crypto, and commodities (prices through 2026-11-02):
+crypto, and commodities (prices through 2026-11-27; crypto and weekend-trading Gulf markets through 2026-11-29):
 
 | Market | Assets |
 |---|---:|
